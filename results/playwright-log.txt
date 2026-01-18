@@ -1,151 +1,55 @@
-{"level":30,"time":"2026-01-17T22:14:24.297Z","pid":4188,"hostname":"Wezen-PC","msg":"Listening on 127.0.0.1:61918"}
-{"level":30,"time":"2026-01-17T22:14:24.385Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method newBrowser"}
-{"level":30,"time":"2026-01-17T22:14:24.667Z","pid":4188,"hostname":"Wezen-PC","msg":"Adding browser to stack: chromium, version: 143.0.7499.4"}
-{"level":30,"time":"2026-01-17T22:14:24.668Z","pid":4188,"hostname":"Wezen-PC","msg":"Adding 0 contexts to browser"}
-{"level":30,"time":"2026-01-17T22:14:24.668Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method newBrowser"}
-{"level":30,"time":"2026-01-17T22:14:24.677Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method newContext"}
-{"level":30,"time":"2026-01-17T22:14:24.677Z","pid":4188,"hostname":"Wezen-PC","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":800,\"width\":1200}}"}
-{"level":30,"time":"2026-01-17T22:14:24.677Z","pid":4188,"hostname":"Wezen-PC","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b830b7a6641da924dfc973ff8069960f\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6\"}"}
-{"level":30,"time":"2026-01-17T22:14:24.677Z","pid":4188,"hostname":"Wezen-PC","msg":"Trace file: "}
-{"level":30,"time":"2026-01-17T22:14:24.691Z","pid":4188,"hostname":"Wezen-PC","msg":"Setting default timeout for context context=5ee9bc2b-d3f0-4c3f-a71c-fcdd2d2efcba to 10000"}
-{"level":30,"time":"2026-01-17T22:14:24.691Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active context: context=5ee9bc2b-d3f0-4c3f-a71c-fcdd2d2efcba"}
-{"level":30,"time":"2026-01-17T22:14:24.691Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method newContext"}
-{"level":30,"time":"2026-01-17T22:14:24.700Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method newPage"}
-{"level":30,"time":"2026-01-17T22:14:24.700Z","pid":4188,"hostname":"Wezen-PC","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b830b7a6641da924dfc973ff8069960f\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=5ee9bc2b-d3f0-4c3f-a71c-fcdd2d2efcba\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@3e82db6edcdd77bc47f28e9c26aafd2e\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":800,\"width\":1200}},\"traceFile\":\"\"}],\"id\":\"browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6\"}"}
-{"level":30,"time":"2026-01-17T22:14:24.882Z","pid":4188,"hostname":"Wezen-PC","msg":"Video path: undefined"}
-{"level":30,"time":"2026-01-17T22:14:24.883Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active page"}
-{"level":30,"time":"2026-01-17T22:14:27.564Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method newPage"}
-{"level":30,"time":"2026-01-17T22:14:27.570Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
-{"level":30,"time":"2026-01-17T22:14:27.570Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #email in page."}
-{"level":30,"time":"2026-01-17T22:14:27.659Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method click"}
-{"level":30,"time":"2026-01-17T22:14:27.665Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:27.665Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #email in page."}
-{"level":30,"time":"2026-01-17T22:14:27.760Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:27.765Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:27.765Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #password in page."}
-{"level":30,"time":"2026-01-17T22:14:27.802Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:32.809Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
-{"level":30,"time":"2026-01-17T22:14:32.809Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with .btn-primary in page."}
-{"level":30,"time":"2026-01-17T22:14:32.827Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method click"}
-{"level":30,"time":"2026-01-17T22:14:37.839Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:37.840Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:37.841Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:37.842Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:37.843Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:37.845Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:37.846Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:37.848Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:37.849Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active context: context=5ee9bc2b-d3f0-4c3f-a71c-fcdd2d2efcba"}
-{"level":30,"time":"2026-01-17T22:14:37.849Z","pid":4188,"hostname":"Wezen-PC","msg":"Changing current active page: page=ff9ac520-0db8-468e-bace-4aa41122bd40"}
-{"level":30,"time":"2026-01-17T22:14:37.849Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active page"}
-{"level":30,"time":"2026-01-17T22:14:37.854Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method closeContext"}
-{"level":30,"time":"2026-01-17T22:14:37.872Z","pid":4188,"hostname":"Wezen-PC","msg":"Removed page=d41d1604-2802-40bd-bdba-6a688634ca25 from context=5ee9bc2b-d3f0-4c3f-a71c-fcdd2d2efcba page stack"}
-{"level":30,"time":"2026-01-17T22:14:37.876Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method closeContext"}
-{"level":30,"time":"2026-01-17T22:14:37.886Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:37.886Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:37.890Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method switchBrowser"}
-{"level":30,"time":"2026-01-17T22:14:37.890Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method switchBrowser"}
-{"level":30,"time":"2026-01-17T22:14:37.896Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method newContext"}
-{"level":30,"time":"2026-01-17T22:14:37.897Z","pid":4188,"hostname":"Wezen-PC","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":800,\"width\":1200}}"}
-{"level":30,"time":"2026-01-17T22:14:37.897Z","pid":4188,"hostname":"Wezen-PC","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b830b7a6641da924dfc973ff8069960f\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6\"}"}
-{"level":30,"time":"2026-01-17T22:14:37.897Z","pid":4188,"hostname":"Wezen-PC","msg":"Trace file: "}
-{"level":30,"time":"2026-01-17T22:14:37.910Z","pid":4188,"hostname":"Wezen-PC","msg":"Setting default timeout for context context=a42fba01-8fe7-4ca1-b6d0-f0d7c76f0ee0 to 10000"}
-{"level":30,"time":"2026-01-17T22:14:37.910Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active context: context=a42fba01-8fe7-4ca1-b6d0-f0d7c76f0ee0"}
-{"level":30,"time":"2026-01-17T22:14:37.910Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method newContext"}
-{"level":30,"time":"2026-01-17T22:14:37.921Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method newPage"}
-{"level":30,"time":"2026-01-17T22:14:37.921Z","pid":4188,"hostname":"Wezen-PC","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b830b7a6641da924dfc973ff8069960f\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=a42fba01-8fe7-4ca1-b6d0-f0d7c76f0ee0\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@3f9122fbf31972c02565b8e8f228c4e9\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":800,\"width\":1200}},\"traceFile\":\"\"}],\"id\":\"browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6\"}"}
-{"level":30,"time":"2026-01-17T22:14:38.089Z","pid":4188,"hostname":"Wezen-PC","msg":"Video path: undefined"}
-{"level":30,"time":"2026-01-17T22:14:38.089Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active page"}
-{"level":30,"time":"2026-01-17T22:14:40.465Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method newPage"}
-{"level":30,"time":"2026-01-17T22:14:40.471Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
-{"level":30,"time":"2026-01-17T22:14:40.471Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #email in page."}
-{"level":30,"time":"2026-01-17T22:14:40.544Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method click"}
-{"level":30,"time":"2026-01-17T22:14:40.549Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:40.549Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #email in page."}
-{"level":30,"time":"2026-01-17T22:14:40.630Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:40.633Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:40.633Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #password in page."}
-{"level":30,"time":"2026-01-17T22:14:40.665Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:45.670Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
-{"level":30,"time":"2026-01-17T22:14:45.670Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with .btn-primary in page."}
-{"level":30,"time":"2026-01-17T22:14:45.694Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method click"}
-{"level":30,"time":"2026-01-17T22:14:50.700Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
-{"level":30,"time":"2026-01-17T22:14:50.700Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with .form-control in page."}
-{"level":30,"time":"2026-01-17T22:14:50.723Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method click"}
-{"level":30,"time":"2026-01-17T22:14:50.726Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:50.726Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with .form-control in page."}
-{"level":30,"time":"2026-01-17T22:14:50.790Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:50.794Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
-{"level":30,"time":"2026-01-17T22:14:50.794Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with .col-2 > .btn in page."}
-{"level":30,"time":"2026-01-17T22:14:50.816Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method click"}
-{"level":30,"time":"2026-01-17T22:14:55.826Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:55.827Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:55.829Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:55.830Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:55.831Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:55.832Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:55.834Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:55.835Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:55.836Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active context: context=a42fba01-8fe7-4ca1-b6d0-f0d7c76f0ee0"}
-{"level":30,"time":"2026-01-17T22:14:55.836Z","pid":4188,"hostname":"Wezen-PC","msg":"Changing current active page: page=b5f83a71-f313-4741-8473-ed8dcc106c7d"}
-{"level":30,"time":"2026-01-17T22:14:55.836Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active page"}
-{"level":30,"time":"2026-01-17T22:14:55.841Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method closeContext"}
-{"level":30,"time":"2026-01-17T22:14:55.858Z","pid":4188,"hostname":"Wezen-PC","msg":"Removed page=3cd4479b-754a-44fb-b0a8-afa8cabfe4f8 from context=a42fba01-8fe7-4ca1-b6d0-f0d7c76f0ee0 page stack"}
-{"level":30,"time":"2026-01-17T22:14:55.861Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method closeContext"}
-{"level":30,"time":"2026-01-17T22:14:55.869Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:55.869Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:14:55.874Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method switchBrowser"}
-{"level":30,"time":"2026-01-17T22:14:55.875Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method switchBrowser"}
-{"level":30,"time":"2026-01-17T22:14:55.880Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method newContext"}
-{"level":30,"time":"2026-01-17T22:14:55.880Z","pid":4188,"hostname":"Wezen-PC","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":800,\"width\":1200}}"}
-{"level":30,"time":"2026-01-17T22:14:55.880Z","pid":4188,"hostname":"Wezen-PC","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b830b7a6641da924dfc973ff8069960f\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6\"}"}
-{"level":30,"time":"2026-01-17T22:14:55.881Z","pid":4188,"hostname":"Wezen-PC","msg":"Trace file: "}
-{"level":30,"time":"2026-01-17T22:14:55.894Z","pid":4188,"hostname":"Wezen-PC","msg":"Setting default timeout for context context=6272a4b5-0fe4-45f4-8bc3-d1e2b69fa51a to 10000"}
-{"level":30,"time":"2026-01-17T22:14:55.894Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active context: context=6272a4b5-0fe4-45f4-8bc3-d1e2b69fa51a"}
-{"level":30,"time":"2026-01-17T22:14:55.894Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method newContext"}
-{"level":30,"time":"2026-01-17T22:14:55.900Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method newPage"}
-{"level":30,"time":"2026-01-17T22:14:55.900Z","pid":4188,"hostname":"Wezen-PC","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b830b7a6641da924dfc973ff8069960f\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=6272a4b5-0fe4-45f4-8bc3-d1e2b69fa51a\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@95ce227d4d19188d5b78894bd37ff2da\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":800,\"width\":1200}},\"traceFile\":\"\"}],\"id\":\"browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6\"}"}
-{"level":30,"time":"2026-01-17T22:14:56.051Z","pid":4188,"hostname":"Wezen-PC","msg":"Video path: undefined"}
-{"level":30,"time":"2026-01-17T22:14:56.051Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active page"}
-{"level":30,"time":"2026-01-17T22:14:58.537Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method newPage"}
-{"level":30,"time":"2026-01-17T22:14:58.542Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
-{"level":30,"time":"2026-01-17T22:14:58.542Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #email in page."}
-{"level":30,"time":"2026-01-17T22:14:58.623Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method click"}
-{"level":30,"time":"2026-01-17T22:14:58.628Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:58.629Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #email in page."}
-{"level":30,"time":"2026-01-17T22:14:58.721Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:58.725Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
-{"level":30,"time":"2026-01-17T22:14:58.725Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #password in page."}
-{"level":30,"time":"2026-01-17T22:14:58.758Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method typeText"}
-{"level":30,"time":"2026-01-17T22:15:03.764Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
-{"level":30,"time":"2026-01-17T22:15:03.764Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with .btn-primary in page."}
-{"level":30,"time":"2026-01-17T22:15:03.781Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method click"}
-{"level":30,"time":"2026-01-17T22:15:08.788Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
-{"level":30,"time":"2026-01-17T22:15:08.789Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with .form-control in page."}
-{"level":30,"time":"2026-01-17T22:15:08.810Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method click"}
-{"level":30,"time":"2026-01-17T22:15:08.814Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
-{"level":30,"time":"2026-01-17T22:15:08.814Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with .form-control in page."}
-{"level":30,"time":"2026-01-17T22:15:08.885Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method typeText"}
-{"level":30,"time":"2026-01-17T22:15:08.887Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
-{"level":30,"time":"2026-01-17T22:15:08.887Z","pid":4188,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with .col-2 > .btn in page."}
-{"level":30,"time":"2026-01-17T22:15:08.913Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method click"}
-{"level":30,"time":"2026-01-17T22:15:13.435Z","pid":4188,"hostname":"Wezen-PC","msg":"Removed page=9a54a595-c35d-4566-b556-8d116522a741 from context=6272a4b5-0fe4-45f4-8bc3-d1e2b69fa51a page stack"}
-{"level":30,"time":"2026-01-17T22:15:13.918Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-18T20:58:00.475Z","pid":4528,"hostname":"Wezen-PC","msg":"Listening on 127.0.0.1:59122"}
+{"level":30,"time":"2026-01-18T20:58:00.560Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-01-18T20:58:01.114Z","pid":4528,"hostname":"Wezen-PC","msg":"Adding browser to stack: chromium, version: 143.0.7499.4"}
+{"level":30,"time":"2026-01-18T20:58:01.115Z","pid":4528,"hostname":"Wezen-PC","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-01-18T20:58:01.115Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-01-18T20:58:01.124Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-01-18T20:58:01.124Z","pid":4528,"hostname":"Wezen-PC","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1200,\"height\":800}}"}
+{"level":30,"time":"2026-01-18T20:58:01.124Z","pid":4528,"hostname":"Wezen-PC","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@c54be6f3006dfb5937976475d24d1e43\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=a16d9c23-8d58-4145-a42e-9e33fc871eaa\"}"}
+{"level":30,"time":"2026-01-18T20:58:01.124Z","pid":4528,"hostname":"Wezen-PC","msg":"Trace file: "}
+{"level":30,"time":"2026-01-18T20:58:01.139Z","pid":4528,"hostname":"Wezen-PC","msg":"Setting default timeout for context context=45f6a49e-e32b-48b0-b928-25857e76f5e2 to 10000"}
+{"level":30,"time":"2026-01-18T20:58:01.140Z","pid":4528,"hostname":"Wezen-PC","msg":"Changed active context: context=45f6a49e-e32b-48b0-b928-25857e76f5e2"}
+{"level":30,"time":"2026-01-18T20:58:01.140Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method newContext"}
+{"level":30,"time":"2026-01-18T20:58:01.147Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-01-18T20:58:01.147Z","pid":4528,"hostname":"Wezen-PC","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@c54be6f3006dfb5937976475d24d1e43\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=45f6a49e-e32b-48b0-b928-25857e76f5e2\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@74f963d8fe5eb98822ca2415e1bc9a5e\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1200,\"height\":800}},\"traceFile\":\"\"}],\"id\":\"browser=a16d9c23-8d58-4145-a42e-9e33fc871eaa\"}"}
+{"level":30,"time":"2026-01-18T20:58:01.365Z","pid":4528,"hostname":"Wezen-PC","msg":"Video path: undefined"}
+{"level":30,"time":"2026-01-18T20:58:01.366Z","pid":4528,"hostname":"Wezen-PC","msg":"Changed active page"}
+{"level":30,"time":"2026-01-18T20:58:04.283Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method newPage"}
+{"level":30,"time":"2026-01-18T20:58:04.303Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-18T20:58:04.304Z","pid":4528,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #email in page."}
+{"level":30,"time":"2026-01-18T20:58:04.459Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method click"}
+{"level":30,"time":"2026-01-18T20:58:04.471Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
+{"level":30,"time":"2026-01-18T20:58:04.471Z","pid":4528,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #email in page."}
+{"level":30,"time":"2026-01-18T20:58:05.100Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method typeText"}
+{"level":30,"time":"2026-01-18T20:58:05.107Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
+{"level":30,"time":"2026-01-18T20:58:05.108Z","pid":4528,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #password in page."}
+{"level":30,"time":"2026-01-18T20:58:05.194Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method typeText"}
+{"level":30,"time":"2026-01-18T20:58:05.205Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-18T20:58:05.206Z","pid":4528,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with .btn-primary in page."}
+{"level":30,"time":"2026-01-18T20:58:05.282Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method click"}
+{"level":30,"time":"2026-01-18T20:58:05.293Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method recordSelector"}
+{"level":30,"time":"2026-01-18T20:58:19.678Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method recordSelector"}
+{"level":30,"time":"2026-01-18T20:58:19.690Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-18T20:58:19.691Z","pid":4528,"hostname":"Wezen-PC","msg":"Strict mode is enabled, find Locator with #pesquisar in page."}
+{"level":30,"time":"2026-01-18T20:58:27.242Z","pid":4528,"hostname":"Wezen-PC","msg":"Removed page=0c65b0f1-5cfe-4f43-b5f3-83e554544130 from context=45f6a49e-e32b-48b0-b928-25857e76f5e2 page stack"}
+{"level":40,"time":"2026-01-18T20:58:27.244Z","pid":4528,"hostname":"Wezen-PC","msg":"Supress locator.click: Target page, context or browser has been closed error"}
+{"level":30,"time":"2026-01-18T20:58:27.244Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method click"}
+{"level":30,"time":"2026-01-18T20:58:27.251Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method typeText"}
 ================= Original suppressed error =================
 Error: Could not find active page
     at exists (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js:11096:11)
     at findLocator (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js:11053:3)
-    at internalClick (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js:12339:25)
-    at click (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js:12322:24)
-    at PlaywrightServer.click (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at typeText (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js:12280:25)
+    at PlaywrightServer.typeText (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js:13635:34)
     at Object.onReceiveHalfClose (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
     at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
     at BaseServerInterceptingCall.handleEndEvent (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
     at ServerHttp2Stream.<anonymous> (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
     at ServerHttp2Stream.emit (node:events:520:35)
+    at endReadableNT (node:internal/streams/readable:1701:12)
 =============================================================
-{"level":30,"time":"2026-01-17T22:15:13.918Z","pid":4188,"hostname":"Wezen-PC","msg":"Error of node method  click"}
-{"level":30,"time":"2026-01-17T22:15:13.921Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-01-18T20:58:27.251Z","pid":4528,"hostname":"Wezen-PC","msg":"Error of node method  typeText"}
+{"level":30,"time":"2026-01-18T20:58:27.263Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method takeScreenshot"}
 ================= Original suppressed error =================
 Error: Tried to take screenshot, but no page was open.
     at exists (C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js:11096:11)
@@ -159,19 +63,19 @@ Error: Tried to take screenshot, but no page was open.
     at endReadableNT (node:internal/streams/readable:1701:12)
     at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
 =============================================================
-{"level":30,"time":"2026-01-17T22:15:13.921Z","pid":4188,"hostname":"Wezen-PC","msg":"Error of node method  takeScreenshot"}
-{"level":30,"time":"2026-01-17T22:15:13.938Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:15:13.938Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:15:13.939Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:15:13.939Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:15:13.939Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:15:13.939Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:15:13.941Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:15:13.941Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:15:13.942Z","pid":4188,"hostname":"Wezen-PC","msg":"Changed active context: context=6272a4b5-0fe4-45f4-8bc3-d1e2b69fa51a"}
-{"level":30,"time":"2026-01-17T22:15:13.943Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method closeContext"}
-{"level":30,"time":"2026-01-17T22:15:13.946Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method closeContext"}
-{"level":30,"time":"2026-01-17T22:15:13.956Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:15:13.956Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2026-01-17T22:15:14.001Z","pid":4188,"hostname":"Wezen-PC","msg":"Start of node method closeAllBrowsers"}
-{"level":30,"time":"2026-01-17T22:15:14.255Z","pid":4188,"hostname":"Wezen-PC","msg":"End of node method closeAllBrowsers"}
+{"level":30,"time":"2026-01-18T20:58:27.264Z","pid":4528,"hostname":"Wezen-PC","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-01-18T20:58:27.337Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-18T20:58:27.338Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-18T20:58:27.341Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-18T20:58:27.342Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-18T20:58:27.344Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-18T20:58:27.344Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-18T20:58:27.347Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-18T20:58:27.348Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-18T20:58:27.351Z","pid":4528,"hostname":"Wezen-PC","msg":"Changed active context: context=45f6a49e-e32b-48b0-b928-25857e76f5e2"}
+{"level":30,"time":"2026-01-18T20:58:27.355Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-01-18T20:58:27.365Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-01-18T20:58:27.379Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-18T20:58:27.380Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-18T20:58:27.474Z","pid":4528,"hostname":"Wezen-PC","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-01-18T20:58:27.948Z","pid":4528,"hostname":"Wezen-PC","msg":"End of node method closeAllBrowsers"}

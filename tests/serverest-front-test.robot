@@ -4,7 +4,13 @@ Library      Browser
 
 
 *** Test Cases ***
-
+Create user
+    open browser
+    Go to the page URL
+    Click on "Cadastrar" button
+    Insert new user data
+    
+    
 Successful login on server rest front
     open browser
     Go to the page URL
@@ -17,6 +23,7 @@ Utilizing the search filter
     fill login fields
     Click on the "entrar" button
     Search for an item
+     
 
 Product interaction
     open browser

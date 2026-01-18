@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-17T18:14:23.493199" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-18T16:57:59.043264" rpa="false" schemaversion="5">
 <suite id="s1" name="Playwright Project" source="C:\Users\joaow\Documents\playwright_project">
 <suite id="s1-s1" name="Tests" source="C:\Users\joaow\Documents\playwright_project\tests">
 <suite id="s1-s1-s1" name="Serverest-Front-Test" source="C:\Users\joaow\Documents\playwright_project\tests\serverest-front-test.robot">
-<test id="s1-s1-s1-t1" name="Successful login on server rest front" line="8">
+<test id="s1-s1-s1-t1" name="Utilizing the search filter" line="20">
 <kw name="open browser" owner="serverest-front">
 <kw name="New Browser" owner="Browser">
-<msg time="2026-01-17T18:14:23.838944" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\joaow\\Documents\\playwright_project\\results\\browser\\traces\\temp\\d01e66af-f492-4a78-b9b1-6371b95d81a7"}</msg>
-<msg time="2026-01-17T18:14:23.862184" level="INFO">Starting Browser process C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:61918</msg>
-<msg time="2026-01-17T18:14:24.671907" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\joaow\\Documents\\playwright_project\\results\\browser\\traces\\temp\\d01e66af-f492-4a78-b9b1-6371b95d81a7"}</msg>
+<msg time="2026-01-18T16:57:59.415283" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\joaow\\Documents\\playwright_project\\results\\browser\\traces\\temp\\feb351a0-bae3-40e7-b4f2-26b34e11c105"}</msg>
+<msg time="2026-01-18T16:57:59.463872" level="INFO">Starting Browser process C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:59122</msg>
+<msg time="2026-01-18T16:58:01.118059" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\joaow\\Documents\\playwright_project\\results\\browser\\traces\\temp\\feb351a0-bae3-40e7-b4f2-26b34e11c105"}</msg>
 <arg>browser=${BROWSER}</arg>
 <arg>headless=${HEADLESS}</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2026-01-17T18:14:23.838200" elapsed="0.834355"/>
+<status status="PASS" start="2026-01-18T16:57:59.413758" elapsed="1.704838"/>
 </kw>
 <kw name="New Context" owner="Browser">
-<msg time="2026-01-17T18:14:24.675659" level="INFO">{
+<msg time="2026-01-18T16:58:01.122883" level="INFO">{
   "acceptDownloads": true,
   "bypassCSP": false,
   "forcedColors": "none",
@@ -27,399 +27,134 @@
   "reducedMotion": "no-preference",
   "serviceWorkers": "allow",
   "viewport": {
-    "height": 800,
-    "width": 1200
+    "width": 1200,
+    "height": 800
   }
 }</msg>
-<msg time="2026-01-17T18:14:24.694714" level="INFO">Successfully created context. </msg>
-<msg time="2026-01-17T18:14:24.695061" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'height': 800, 'width': 1200}}</msg>
+<msg time="2026-01-18T16:58:01.143226" level="INFO">Successfully created context. </msg>
+<msg time="2026-01-18T16:58:01.143595" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1200, 'height': 800}}</msg>
 <arg>viewport={"width": 1200, "height":800 }</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new BrowserContext with specified options.</doc>
-<status status="PASS" start="2026-01-17T18:14:24.672964" elapsed="0.022685"/>
+<status status="PASS" start="2026-01-18T16:58:01.119063" elapsed="0.024924"/>
 </kw>
-<status status="PASS" start="2026-01-17T18:14:23.837360" elapsed="0.858698"/>
+<status status="PASS" start="2026-01-18T16:57:59.412347" elapsed="1.731885"/>
 </kw>
 <kw name="Go to the page URL" owner="serverest-front">
 <kw name="New Page" owner="Browser">
-<msg time="2026-01-17T18:14:27.567774" level="INFO">Successfully initialized new page object and opened url: https://front.serverest.dev/login</msg>
+<msg time="2026-01-18T16:58:04.291475" level="INFO">Successfully initialized new page object and opened url: https://front.serverest.dev/login</msg>
 <arg>url=${BASE_URL}</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2026-01-17T18:14:24.699119" elapsed="2.869109"/>
+<status status="PASS" start="2026-01-18T16:58:01.145725" elapsed="3.146972"/>
 </kw>
-<status status="PASS" start="2026-01-17T18:14:24.697716" elapsed="2.870781"/>
+<status status="PASS" start="2026-01-18T16:58:01.144762" elapsed="3.148701"/>
 </kw>
 <kw name="fill login fields" owner="serverest-front">
 <kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:14:27.570335" level="INFO">Clicks the element '#email'.</msg>
+<msg time="2026-01-18T16:58:04.299210" level="INFO">Clicks the element '#email'.</msg>
 <arg>selector=${EMAIL_FIELD}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:27.569386" elapsed="0.093194"/>
+<status status="PASS" start="2026-01-18T16:58:04.297135" elapsed="0.168833"/>
 </kw>
 <kw name="Type Text" owner="Browser">
-<msg time="2026-01-17T18:14:27.664276" level="INFO">Types the text 'joaowezen@gmail.com' in the given field.</msg>
+<msg time="2026-01-18T16:58:04.468148" level="INFO">Types the text 'juppuddoimmagre-7376@yopmail.com' in the given field.</msg>
 <arg>selector=${EMAIL_FIELD}</arg>
-<arg>txt=joaowezen@gmail.com</arg>
+<arg>txt=${USER_EMAIL}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:27.663132" elapsed="0.100528"/>
+<status status="PASS" start="2026-01-18T16:58:04.466558" elapsed="0.637117"/>
 </kw>
 <kw name="Type Text" owner="Browser">
-<msg time="2026-01-17T18:14:27.765209" level="INFO">Types the text 'souza1020' in the given field.</msg>
+<msg time="2026-01-18T16:58:05.106552" level="INFO">Types the text '123456' in the given field.</msg>
 <arg>selector=${PASSWORD_FIELD}</arg>
-<arg>txt=souza1020</arg>
+<arg>txt=${USER_PASSWORD}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:27.764042" elapsed="0.041623"/>
+<status status="PASS" start="2026-01-18T16:58:05.104239" elapsed="0.094589"/>
 </kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-01-17T18:14:32.807529" level="INFO">Slept 5 seconds.</msg>
-<arg>time_=5s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-01-17T18:14:27.806220" elapsed="5.001605"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:14:27.568995" elapsed="5.239000"/>
+<status status="PASS" start="2026-01-18T16:58:04.295132" elapsed="0.904229"/>
 </kw>
 <kw name="Click on the &quot;entrar&quot; button" owner="serverest-front">
 <kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:14:32.809664" level="INFO">Clicks the element '.btn-primary'.</msg>
+<msg time="2026-01-18T16:58:05.203188" level="INFO">Clicks the element '.btn-primary'.</msg>
 <arg>selector=${ENTRAR_BUTTON}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:32.809075" elapsed="0.021573"/>
+<status status="PASS" start="2026-01-18T16:58:05.201577" elapsed="0.084984"/>
 </kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-01-17T18:14:37.831987" level="INFO">Slept 5 seconds.</msg>
-<arg>time_=5s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-01-17T18:14:32.830862" elapsed="5.001803"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:14:32.808577" elapsed="5.024379"/>
-</kw>
-<msg time="2026-01-17T18:14:37.847958" level="INFO">Switching context to context=5ee9bc2b-d3f0-4c3f-a71c-fcdd2d2efcba in CURRENT</msg>
-<msg time="2026-01-17T18:14:37.855493" level="INFO">Successfully changed active context: context=5ee9bc2b-d3f0-4c3f-a71c-fcdd2d2efcba</msg>
-<msg time="2026-01-17T18:14:37.879148" level="INFO">Successfully closed Context</msg>
-<status status="PASS" start="2026-01-17T18:14:23.833533" elapsed="14.000319"/>
-</test>
-<test id="s1-s1-s1-t2" name="Utilizing the search filter" line="14">
-<kw name="open browser" owner="serverest-front">
-<kw name="New Browser" owner="Browser">
-<msg time="2026-01-17T18:14:37.891070" level="INFO">Switching browser to browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6</msg>
-<msg time="2026-01-17T18:14:37.893121" level="INFO">Successfully changed active browser: browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6</msg>
-<msg time="2026-01-17T18:14:37.893337" level="INFO">Reusing existing browser with id: browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6</msg>
-<arg>browser=${BROWSER}</arg>
-<arg>headless=${HEADLESS}</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2026-01-17T18:14:37.889829" elapsed="0.003623"/>
-</kw>
-<kw name="New Context" owner="Browser">
-<msg time="2026-01-17T18:14:37.895890" level="INFO">{
-  "acceptDownloads": true,
-  "bypassCSP": false,
-  "forcedColors": "none",
-  "ignoreHTTPSErrors": false,
-  "javaScriptEnabled": true,
-  "offline": false,
-  "reducedMotion": "no-preference",
-  "serviceWorkers": "allow",
-  "viewport": {
-    "height": 800,
-    "width": 1200
-  }
-}</msg>
-<msg time="2026-01-17T18:14:37.914553" level="INFO">Successfully created context. </msg>
-<msg time="2026-01-17T18:14:37.915860" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'height': 800, 'width': 1200}}</msg>
-<arg>viewport={"width": 1200, "height":800 }</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Create a new BrowserContext with specified options.</doc>
-<status status="PASS" start="2026-01-17T18:14:37.893649" elapsed="0.023311"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:14:37.888979" elapsed="0.028734"/>
-</kw>
-<kw name="Go to the page URL" owner="serverest-front">
-<kw name="New Page" owner="Browser">
-<msg time="2026-01-17T18:14:40.467982" level="INFO">Successfully initialized new page object and opened url: https://front.serverest.dev/login</msg>
-<arg>url=${BASE_URL}</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-01-17T18:14:37.920702" elapsed="2.547950"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:14:37.919666" elapsed="2.549171"/>
-</kw>
-<kw name="fill login fields" owner="serverest-front">
-<kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:14:40.471311" level="INFO">Clicks the element '#email'.</msg>
-<arg>selector=${EMAIL_FIELD}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:40.470404" elapsed="0.077195"/>
-</kw>
-<kw name="Type Text" owner="Browser">
-<msg time="2026-01-17T18:14:40.549138" level="INFO">Types the text 'joaowezen@gmail.com' in the given field.</msg>
-<arg>selector=${EMAIL_FIELD}</arg>
-<arg>txt=joaowezen@gmail.com</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:40.547856" elapsed="0.085379"/>
-</kw>
-<kw name="Type Text" owner="Browser">
-<msg time="2026-01-17T18:14:40.634005" level="INFO">Types the text 'souza1020' in the given field.</msg>
-<arg>selector=${PASSWORD_FIELD}</arg>
-<arg>txt=souza1020</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:40.633457" elapsed="0.034211"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-01-17T18:14:45.668912" level="INFO">Slept 5 seconds.</msg>
-<arg>time_=5s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-01-17T18:14:40.667888" elapsed="5.001332"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:14:40.469664" elapsed="5.199750"/>
-</kw>
-<kw name="Click on the &quot;entrar&quot; button" owner="serverest-front">
-<kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:14:45.671111" level="INFO">Clicks the element '.btn-primary'.</msg>
-<arg>selector=${ENTRAR_BUTTON}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:45.670592" elapsed="0.025915"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-01-17T18:14:50.698497" level="INFO">Slept 5 seconds.</msg>
-<arg>time_=5s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-01-17T18:14:45.696727" elapsed="5.002118"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:14:45.669989" elapsed="5.028985"/>
+<status status="PASS" start="2026-01-18T16:58:05.200333" elapsed="0.087188"/>
 </kw>
 <kw name="Search for an item" owner="serverest-front">
+<kw name="Record Selector" owner="Browser">
+<msg time="2026-01-18T16:58:19.683809" level="INFO">Selector: ".form-control"</msg>
+<tag>PageContent</tag>
+<doc>Record the selector that is under mouse.</doc>
+<status status="PASS" start="2026-01-18T16:58:05.290160" elapsed="14.394402"/>
+</kw>
 <kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:14:50.701110" level="INFO">Clicks the element '.form-control'.</msg>
+<msg time="2026-01-18T16:58:19.687168" level="INFO">Clicks the element '#pesquisar'.</msg>
 <arg>selector=${SEARCH_FILTER}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:50.700556" elapsed="0.025396"/>
+<status status="PASS" start="2026-01-18T16:58:19.685018" elapsed="7.562751"/>
 </kw>
 <kw name="Type Text" owner="Browser">
-<msg time="2026-01-17T18:14:50.727306" level="INFO">Types the text ' Produto Qualquer' in the given field.</msg>
-<arg>selector=${SEARCH_FILTER}</arg>
-<arg>txt= Produto Qualquer</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:50.726310" elapsed="0.067254"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:14:50.794729" level="INFO">Clicks the element '.col-2 &gt; .btn'.</msg>
-<arg>selector=${SEARCH_BTUN}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:50.793910" elapsed="0.025177"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-01-17T18:14:55.820197" level="INFO">Slept 5 seconds.</msg>
-<arg>time_=5s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-01-17T18:14:50.819300" elapsed="5.001208"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:14:50.700104" elapsed="5.120582"/>
-</kw>
-<msg time="2026-01-17T18:14:55.835215" level="INFO">Switching context to context=a42fba01-8fe7-4ca1-b6d0-f0d7c76f0ee0 in CURRENT</msg>
-<msg time="2026-01-17T18:14:55.841946" level="INFO">Successfully changed active context: context=a42fba01-8fe7-4ca1-b6d0-f0d7c76f0ee0</msg>
-<msg time="2026-01-17T18:14:55.863753" level="INFO">Successfully closed Context</msg>
-<status status="PASS" start="2026-01-17T18:14:37.880131" elapsed="17.941034"/>
-</test>
-<test id="s1-s1-s1-t3" name="Product interaction" line="21">
-<kw name="open browser" owner="serverest-front">
-<kw name="New Browser" owner="Browser">
-<msg time="2026-01-17T18:14:55.875607" level="INFO">Switching browser to browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6</msg>
-<msg time="2026-01-17T18:14:55.877452" level="INFO">Successfully changed active browser: browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6</msg>
-<msg time="2026-01-17T18:14:55.877684" level="INFO">Reusing existing browser with id: browser=2e45ec93-4d08-451f-abcb-9fd28efe5bf6</msg>
-<arg>browser=${BROWSER}</arg>
-<arg>headless=${HEADLESS}</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2026-01-17T18:14:55.874929" elapsed="0.002890"/>
-</kw>
-<kw name="New Context" owner="Browser">
-<msg time="2026-01-17T18:14:55.879938" level="INFO">{
-  "acceptDownloads": true,
-  "bypassCSP": false,
-  "forcedColors": "none",
-  "ignoreHTTPSErrors": false,
-  "javaScriptEnabled": true,
-  "offline": false,
-  "reducedMotion": "no-preference",
-  "serviceWorkers": "allow",
-  "viewport": {
-    "height": 800,
-    "width": 1200
-  }
-}</msg>
-<msg time="2026-01-17T18:14:55.897144" level="INFO">Successfully created context. </msg>
-<msg time="2026-01-17T18:14:55.897345" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'height': 800, 'width': 1200}}</msg>
-<arg>viewport={"width": 1200, "height":800 }</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Create a new BrowserContext with specified options.</doc>
-<status status="PASS" start="2026-01-17T18:14:55.878024" elapsed="0.019444"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:14:55.873727" elapsed="0.023892"/>
-</kw>
-<kw name="Go to the page URL" owner="serverest-front">
-<kw name="New Page" owner="Browser">
-<msg time="2026-01-17T18:14:58.540448" level="INFO">Successfully initialized new page object and opened url: https://front.serverest.dev/login</msg>
-<arg>url=${BASE_URL}</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-01-17T18:14:55.899085" elapsed="2.641735"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:14:55.898228" elapsed="2.642795"/>
-</kw>
-<kw name="fill login fields" owner="serverest-front">
-<kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:14:58.542856" level="INFO">Clicks the element '#email'.</msg>
-<arg>selector=${EMAIL_FIELD}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:58.542208" elapsed="0.084524"/>
-</kw>
-<kw name="Type Text" owner="Browser">
-<msg time="2026-01-17T18:14:58.628509" level="INFO">Types the text 'joaowezen@gmail.com' in the given field.</msg>
-<arg>selector=${EMAIL_FIELD}</arg>
-<arg>txt=joaowezen@gmail.com</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:58.627108" elapsed="0.097256"/>
-</kw>
-<kw name="Type Text" owner="Browser">
-<msg time="2026-01-17T18:14:58.725597" level="INFO">Types the text 'souza1020' in the given field.</msg>
-<arg>selector=${PASSWORD_FIELD}</arg>
-<arg>txt=souza1020</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:14:58.724726" elapsed="0.036608"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-01-17T18:15:03.763301" level="INFO">Slept 5 seconds.</msg>
-<arg>time_=5s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-01-17T18:14:58.761818" elapsed="5.001819"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:14:58.541667" elapsed="5.222157"/>
-</kw>
-<kw name="Click on the &quot;entrar&quot; button" owner="serverest-front">
-<kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:15:03.765370" level="INFO">Clicks the element '.btn-primary'.</msg>
-<arg>selector=${ENTRAR_BUTTON}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:15:03.764863" elapsed="0.020124"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-01-17T18:15:08.786260" level="INFO">Slept 5 seconds.</msg>
-<arg>time_=5s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-01-17T18:15:03.785329" elapsed="5.001386"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:15:03.764445" elapsed="5.022468"/>
-</kw>
-<kw name="Search for an item" owner="serverest-front">
-<kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:15:08.788969" level="INFO">Clicks the element '.form-control'.</msg>
-<arg>selector=${SEARCH_FILTER}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:15:08.788475" elapsed="0.024751"/>
-</kw>
-<kw name="Type Text" owner="Browser">
-<msg time="2026-01-17T18:15:08.814815" level="INFO">Types the text ' Produto Qualquer' in the given field.</msg>
-<arg>selector=${SEARCH_FILTER}</arg>
-<arg>txt= Produto Qualquer</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:15:08.813854" elapsed="0.073756"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:15:08.888423" level="INFO">Clicks the element '.col-2 &gt; .btn'.</msg>
-<arg>selector=${SEARCH_BTUN}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-17T18:15:08.887884" elapsed="0.027863"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-01-17T18:15:13.917263" level="INFO">Slept 5 seconds.</msg>
-<arg>time_=5s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-01-17T18:15:08.916090" elapsed="5.001826"/>
-</kw>
-<status status="PASS" start="2026-01-17T18:15:08.787753" elapsed="5.130335"/>
-</kw>
-<kw name="Get product name" owner="serverest-front">
-<kw name="Click" owner="Browser">
-<msg time="2026-01-17T18:15:13.919365" level="INFO">Clicks the element '.card:nth-child(1) .card-title'.</msg>
-<msg time="2026-01-17T18:15:13.924014" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+<msg time="2026-01-18T16:58:27.249702" level="INFO">Types the text ' Produto Qualquer' in the given field.</msg>
+<msg time="2026-01-18T16:58:27.268807" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
 Error: Tried to take screenshot, but no page was open.</msg>
-<msg time="2026-01-17T18:15:13.924231" level="INFO">See also file:///C:/Users/joaow/Documents/playwright_project/results/playwright-log.txt for additional details.</msg>
-<msg time="2026-01-17T18:15:13.924749" level="FAIL">Error: Could not find active page</msg>
-<arg>selector=${PRODUCT_NAME_TAB}</arg>
+<msg time="2026-01-18T16:58:27.269646" level="INFO">See also file:///C:/Users/joaow/Documents/playwright_project/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-01-18T16:58:27.271698" level="FAIL">Error: Could not find active page</msg>
+<arg>selector=${SEARCH_FILTER}</arg>
+<arg>txt= Produto Qualquer</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="FAIL" start="2026-01-18T16:58:27.248277" elapsed="0.048337">Error: Could not find active page</status>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>selector=${SEARCH_BTUN}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="FAIL" start="2026-01-17T18:15:13.918915" elapsed="0.012184">Error: Could not find active page</status>
+<status status="NOT RUN" start="2026-01-18T16:58:27.297277" elapsed="0.000431"/>
 </kw>
-<status status="FAIL" start="2026-01-17T18:15:13.918520" elapsed="0.012779">Error: Could not find active page</status>
+<kw name="Sleep" owner="BuiltIn">
+<arg>time_=5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-01-18T16:58:27.298197" elapsed="0.000333"/>
 </kw>
-<msg time="2026-01-17T18:15:13.942283" level="INFO">Switching context to context=6272a4b5-0fe4-45f4-8bc3-d1e2b69fa51a in CURRENT</msg>
-<msg time="2026-01-17T18:15:13.944417" level="INFO">Successfully changed active context: context=6272a4b5-0fe4-45f4-8bc3-d1e2b69fa51a</msg>
-<msg time="2026-01-17T18:15:13.949132" level="INFO">Successfully closed Context</msg>
-<status status="FAIL" start="2026-01-17T18:14:55.864975" elapsed="18.066979">Error: Could not find active page</status>
+<status status="FAIL" start="2026-01-18T16:58:05.288749" elapsed="22.010194">Error: Could not find active page</status>
+</kw>
+<msg time="2026-01-18T16:58:27.347949" level="INFO">Switching context to context=45f6a49e-e32b-48b0-b928-25857e76f5e2 in CURRENT</msg>
+<msg time="2026-01-18T16:58:27.354300" level="INFO">Successfully changed active context: context=45f6a49e-e32b-48b0-b928-25857e76f5e2</msg>
+<msg time="2026-01-18T16:58:27.367434" level="INFO">Successfully closed Context</msg>
+<status status="FAIL" start="2026-01-18T16:57:59.407316" elapsed="27.892442">Error: Could not find active page</status>
 </test>
-<status status="FAIL" start="2026-01-17T18:14:23.541913" elapsed="50.408604"/>
+<status status="FAIL" start="2026-01-18T16:57:59.114206" elapsed="28.256131"/>
 </suite>
-<status status="FAIL" start="2026-01-17T18:14:23.536132" elapsed="50.423237"/>
+<status status="FAIL" start="2026-01-18T16:57:59.103969" elapsed="28.280440"/>
 </suite>
-<status status="FAIL" start="2026-01-17T18:14:23.497504" elapsed="50.468516"/>
+<status status="FAIL" start="2026-01-18T16:57:59.047561" elapsed="28.354756"/>
 </suite>
 <statistics>
 <total>
-<stat pass="2" fail="1" skip="0">All Tests</stat>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Playwright Project" id="s1" pass="2" fail="1" skip="0">Playwright Project</stat>
-<stat name="Tests" id="s1-s1" pass="2" fail="1" skip="0">Playwright Project.Tests</stat>
-<stat name="Serverest-Front-Test" id="s1-s1-s1" pass="2" fail="1" skip="0">Playwright Project.Tests.Serverest-Front-Test</stat>
+<stat name="Playwright Project" id="s1" pass="0" fail="1" skip="0">Playwright Project</stat>
+<stat name="Tests" id="s1-s1" pass="0" fail="1" skip="0">Playwright Project.Tests</stat>
+<stat name="Serverest-Front-Test" id="s1-s1-s1" pass="0" fail="1" skip="0">Playwright Project.Tests.Serverest-Front-Test</stat>
 </suite>
 </statistics>
 <errors>
