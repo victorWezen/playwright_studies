@@ -4,6 +4,8 @@ Library        Browser
 Resource       locators-severest-front.resource
 
 
+
+
 *** Variables ***
 
 ${BROWSER}         chromium
@@ -32,17 +34,14 @@ fill login fields
 
 Click on the "entrar" button
     Click    selector=${ENTRAR_BUTTON}
-    
+
 
 Search for an item 
-    Record Selector
-    Click        selector=${SEARCH_FILTER}
-    Type Text    selector=${SEARCH_FILTER}        txt= Produto Qualquer
-    Click        selector=${SEARCH_BTUN}
-    Sleep        time_=5s 
+    Wait For Elements State    selector=${SEARCH_FILTER}         state=visible
+    Click                      selector=${SEARCH_FILTER}
+    Type Text                  selector=${SEARCH_FILTER}        txt= Produto Qualquer
+    Click                      selector=${SEARCH_BTUN}
       
-   
-
 Get product name
     Click        selector=${PRODUCT_NAME_TAB}
 

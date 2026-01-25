@@ -1,5 +1,5 @@
 *** Settings ***
-Resource     internet-heroku-app.resource
+Resource     ../resources/herouku-app/internet-heroku-app.resource
 Library      Browser
 
 

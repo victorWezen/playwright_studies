@@ -13,6 +13,7 @@ Go to the page
 
 Check pageTitle   
     Get Title    equal    The Internet
-
+    Sleep        time_=5s
+    
 Check page Header
     Get Text    ${PAGE_HEADER}        contains    Welcome to the-internet
