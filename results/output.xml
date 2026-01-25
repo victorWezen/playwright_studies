@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-18T16:57:59.043264" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-25T19:12:23.416256" rpa="false" schemaversion="5">
 <suite id="s1" name="Playwright Project" source="C:\Users\joaow\Documents\playwright_project">
 <suite id="s1-s1" name="Tests" source="C:\Users\joaow\Documents\playwright_project\tests">
-<suite id="s1-s1-s1" name="Serverest-Front-Test" source="C:\Users\joaow\Documents\playwright_project\tests\serverest-front-test.robot">
-<test id="s1-s1-s1-t1" name="Utilizing the search filter" line="20">
-<kw name="open browser" owner="serverest-front">
+<suite id="s1-s1-s1" name="Internet-Heroku-App" source="C:\Users\joaow\Documents\playwright_project\tests\internet-heroku-app.robot">
+<test id="s1-s1-s1-t1" name="Testing new tab functionalities" line="13">
+<kw name="Go to the windows page" owner="internet-heroku-app">
 <kw name="New Browser" owner="Browser">
-<msg time="2026-01-18T16:57:59.415283" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\joaow\\Documents\\playwright_project\\results\\browser\\traces\\temp\\feb351a0-bae3-40e7-b4f2-26b34e11c105"}</msg>
-<msg time="2026-01-18T16:57:59.463872" level="INFO">Starting Browser process C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:59122</msg>
-<msg time="2026-01-18T16:58:01.118059" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\joaow\\Documents\\playwright_project\\results\\browser\\traces\\temp\\feb351a0-bae3-40e7-b4f2-26b34e11c105"}</msg>
+<msg time="2026-01-25T19:12:23.670319" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\joaow\\Documents\\playwright_project\\results\\browser\\traces\\temp\\ec0882e0-b9e5-4984-8ba0-da8c3bc61604"}</msg>
+<msg time="2026-01-25T19:12:23.693579" level="INFO">Starting Browser process C:\Users\joaow\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:55341</msg>
+<msg time="2026-01-25T19:12:24.535225" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\joaow\\Documents\\playwright_project\\results\\browser\\traces\\temp\\ec0882e0-b9e5-4984-8ba0-da8c3bc61604"}</msg>
 <arg>browser=${BROWSER}</arg>
 <arg>headless=${HEADLESS}</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2026-01-18T16:57:59.413758" elapsed="1.704838"/>
+<status status="PASS" start="2026-01-25T19:12:23.669513" elapsed="0.866307"/>
 </kw>
 <kw name="New Context" owner="Browser">
-<msg time="2026-01-18T16:58:01.122883" level="INFO">{
+<msg time="2026-01-25T19:12:24.538773" level="INFO">{
   "acceptDownloads": true,
   "bypassCSP": false,
   "forcedColors": "none",
@@ -27,134 +27,191 @@
   "reducedMotion": "no-preference",
   "serviceWorkers": "allow",
   "viewport": {
-    "width": 1200,
-    "height": 800
+    "height": 800,
+    "width": 1200
   }
 }</msg>
-<msg time="2026-01-18T16:58:01.143226" level="INFO">Successfully created context. </msg>
-<msg time="2026-01-18T16:58:01.143595" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1200, 'height': 800}}</msg>
+<msg time="2026-01-25T19:12:24.555502" level="INFO">Successfully created context. </msg>
+<msg time="2026-01-25T19:12:24.555871" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'height': 800, 'width': 1200}}</msg>
 <arg>viewport={"width": 1200, "height":800 }</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new BrowserContext with specified options.</doc>
-<status status="PASS" start="2026-01-18T16:58:01.119063" elapsed="0.024924"/>
+<status status="PASS" start="2026-01-25T19:12:24.536180" elapsed="0.020025"/>
 </kw>
-<status status="PASS" start="2026-01-18T16:57:59.412347" elapsed="1.731885"/>
-</kw>
-<kw name="Go to the page URL" owner="serverest-front">
 <kw name="New Page" owner="Browser">
-<msg time="2026-01-18T16:58:04.291475" level="INFO">Successfully initialized new page object and opened url: https://front.serverest.dev/login</msg>
-<arg>url=${BASE_URL}</arg>
+<msg time="2026-01-25T19:12:27.425915" level="INFO">Successfully initialized new page object and opened url: https://the-internet.herokuapp.com/windows</msg>
+<arg>${URL}/windows</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2026-01-18T16:58:01.145725" elapsed="3.146972"/>
+<status status="PASS" start="2026-01-25T19:12:24.556634" elapsed="2.869953"/>
 </kw>
-<status status="PASS" start="2026-01-18T16:58:01.144762" elapsed="3.148701"/>
+<status status="PASS" start="2026-01-25T19:12:23.668622" elapsed="3.758201"/>
 </kw>
-<kw name="fill login fields" owner="serverest-front">
+<kw name="Check pageTitle" owner="internet-heroku-app">
+<kw name="Get Title" owner="Browser">
+<msg time="2026-01-25T19:12:27.453068" level="INFO">Title: 'The Internet'</msg>
+<arg>equal</arg>
+<arg>The Internet</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.427687" elapsed="0.026085"/>
+</kw>
+<status status="PASS" start="2026-01-25T19:12:27.427228" elapsed="0.027208"/>
+</kw>
+<kw name="Check the 'click here' button" owner="internet-heroku-app">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-01-25T19:12:27.483684" level="INFO">Waited for Element with selector a:nth-child(2) at state visible</msg>
+<arg>${CLICK_HERE_BUTTON}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.456361" elapsed="0.027574"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<arg>should be</arg>
+<arg>${URL}/windows</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.484136" elapsed="0.003679"/>
+</kw>
+<kw name="Get Page Ids" owner="Browser">
+<msg time="2026-01-25T19:12:27.493651" level="INFO">${pages_before} = ['page=a5f26a8f-7b41-4960-a2df-922ac8e4714b']</msg>
+<var>${pages_before}</var>
+<tag>Assertion</tag>
+<tag>BrowserControl</tag>
+<tag>Getter</tag>
+<doc>Returns a list of page ids based on the context and browser selection.
+See `Browser, Context and Page` for more information about Page and related concepts.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.488095" elapsed="0.005874"/>
+</kw>
 <kw name="Click" owner="Browser">
-<msg time="2026-01-18T16:58:04.299210" level="INFO">Clicks the element '#email'.</msg>
-<arg>selector=${EMAIL_FIELD}</arg>
+<msg time="2026-01-25T19:12:27.495253" level="INFO">Clicks the element 'a:nth-child(2)'.</msg>
+<arg>${CLICK_HERE_BUTTON}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-18T16:58:04.297135" elapsed="0.168833"/>
+<status status="PASS" start="2026-01-25T19:12:27.494267" elapsed="0.125645"/>
 </kw>
-<kw name="Type Text" owner="Browser">
-<msg time="2026-01-18T16:58:04.468148" level="INFO">Types the text 'juppuddoimmagre-7376@yopmail.com' in the given field.</msg>
-<arg>selector=${EMAIL_FIELD}</arg>
-<arg>txt=${USER_EMAIL}</arg>
-<tag>PageContent</tag>
+<kw name="Get Page Ids" owner="Browser">
+<msg time="2026-01-25T19:12:27.627371" level="INFO">${pages_after} = ['page=a5f26a8f-7b41-4960-a2df-922ac8e4714b']</msg>
+<var>${pages_after}</var>
+<tag>Assertion</tag>
+<tag>BrowserControl</tag>
+<tag>Getter</tag>
+<doc>Returns a list of page ids based on the context and browser selection.
+See `Browser, Context and Page` for more information about Page and related concepts.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.620559" elapsed="0.007331"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-25T19:12:27.629114" level="INFO">${new_page} = page=a5f26a8f-7b41-4960-a2df-922ac8e4714b</msg>
+<var>${new_page}</var>
+<arg>${pages_after}[-1]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.628219" elapsed="0.001132"/>
+</kw>
+<return>
+<value>${pages_before}</value>
+<value>${new_page}</value>
+<status status="PASS" start="2026-01-25T19:12:27.629524" elapsed="0.000389"/>
+</return>
+<msg time="2026-01-25T19:12:27.630236" level="INFO">${previous_pages} = ['page=a5f26a8f-7b41-4960-a2df-922ac8e4714b']</msg>
+<msg time="2026-01-25T19:12:27.630557" level="INFO">${new_page} = page=a5f26a8f-7b41-4960-a2df-922ac8e4714b</msg>
+<var>${previous_pages}</var>
+<var>${new_page}</var>
+<status status="PASS" start="2026-01-25T19:12:27.455411" elapsed="0.175273"/>
+</kw>
+<kw name="Validate New Window Redirection" owner="internet-heroku-app">
+<kw name="Switch Page" owner="Browser">
+<msg time="2026-01-25T19:12:27.633449" level="INFO">Switching to page page=a5f26a8f-7b41-4960-a2df-922ac8e4714b,context CURRENT, browser CURRENT</msg>
+<msg time="2026-01-25T19:12:27.642951" level="INFO">Returned active page id</msg>
+<arg>${new_page}</arg>
+<tag>BrowserControl</tag>
 <tag>Setter</tag>
-<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-01-18T16:58:04.466558" elapsed="0.637117"/>
+<doc>Switches the active browser page to another open page by ``id`` or ``NEW``.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.632295" elapsed="0.011298"/>
 </kw>
-<kw name="Type Text" owner="Browser">
-<msg time="2026-01-18T16:58:05.106552" level="INFO">Types the text '123456' in the given field.</msg>
-<arg>selector=${PASSWORD_FIELD}</arg>
-<arg>txt=${USER_PASSWORD}</arg>
+<kw name="Wait For Load State" owner="Browser">
+<msg time="2026-01-25T19:12:27.646078" level="INFO">Waiting page load to state to receive load in 10000.0</msg>
+<msg time="2026-01-25T19:12:27.651702" level="INFO">Load state load got in 10000</msg>
+<arg>load</arg>
 <tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits that the page reaches the required load state.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.644262" elapsed="0.008060"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-01-25T19:12:27.688401" level="INFO">Text: 'Opening a new window'</msg>
+<arg>h3</arg>
+<arg>==</arg>
+<arg>Opening a new window</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.652645" elapsed="0.036642"/>
+</kw>
+<arg>${new_page}</arg>
+<status status="PASS" start="2026-01-25T19:12:27.631279" elapsed="0.058593"/>
+</kw>
+<kw name="Going back to the previous page" owner="internet-heroku-app">
+<kw name="Switch Page" owner="Browser">
+<msg time="2026-01-25T19:12:27.693329" level="INFO">Switching to page page=a5f26a8f-7b41-4960-a2df-922ac8e4714b,context CURRENT, browser CURRENT</msg>
+<msg time="2026-01-25T19:12:27.701156" level="INFO">Returned active page id</msg>
+<arg>${previous_pages}[0]</arg>
+<tag>BrowserControl</tag>
 <tag>Setter</tag>
-<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-01-18T16:58:05.104239" elapsed="0.094589"/>
+<doc>Switches the active browser page to another open page by ``id`` or ``NEW``.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.691862" elapsed="0.009691"/>
 </kw>
-<status status="PASS" start="2026-01-18T16:58:04.295132" elapsed="0.904229"/>
-</kw>
-<kw name="Click on the &quot;entrar&quot; button" owner="serverest-front">
-<kw name="Click" owner="Browser">
-<msg time="2026-01-18T16:58:05.203188" level="INFO">Clicks the element '.btn-primary'.</msg>
-<arg>selector=${ENTRAR_BUTTON}</arg>
+<kw name="Wait For Load State" owner="Browser">
+<msg time="2026-01-25T19:12:27.703215" level="INFO">Waiting page load to state to receive load in 10000.0</msg>
+<msg time="2026-01-25T19:12:27.708329" level="INFO">Load state load got in 10000</msg>
+<arg>load</arg>
 <tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-18T16:58:05.201577" elapsed="0.084984"/>
+<tag>Wait</tag>
+<doc>Waits that the page reaches the required load state.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.701966" elapsed="0.006985"/>
 </kw>
-<status status="PASS" start="2026-01-18T16:58:05.200333" elapsed="0.087188"/>
-</kw>
-<kw name="Search for an item" owner="serverest-front">
-<kw name="Record Selector" owner="Browser">
-<msg time="2026-01-18T16:58:19.683809" level="INFO">Selector: ".form-control"</msg>
+<kw name="Get Url" owner="Browser">
+<arg>should be</arg>
+<arg>${URL}/windows</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
 <tag>PageContent</tag>
-<doc>Record the selector that is under mouse.</doc>
-<status status="PASS" start="2026-01-18T16:58:05.290160" elapsed="14.394402"/>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2026-01-25T19:12:27.709341" elapsed="0.002829"/>
 </kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-01-18T16:58:19.687168" level="INFO">Clicks the element '#pesquisar'.</msg>
-<arg>selector=${SEARCH_FILTER}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-01-18T16:58:19.685018" elapsed="7.562751"/>
+<arg>${previous_pages}</arg>
+<status status="PASS" start="2026-01-25T19:12:27.690590" elapsed="0.021912"/>
 </kw>
-<kw name="Type Text" owner="Browser">
-<msg time="2026-01-18T16:58:27.249702" level="INFO">Types the text ' Produto Qualquer' in the given field.</msg>
-<msg time="2026-01-18T16:58:27.268807" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
-Error: Tried to take screenshot, but no page was open.</msg>
-<msg time="2026-01-18T16:58:27.269646" level="INFO">See also file:///C:/Users/joaow/Documents/playwright_project/results/playwright-log.txt for additional details.</msg>
-<msg time="2026-01-18T16:58:27.271698" level="FAIL">Error: Could not find active page</msg>
-<arg>selector=${SEARCH_FILTER}</arg>
-<arg>txt= Produto Qualquer</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="FAIL" start="2026-01-18T16:58:27.248277" elapsed="0.048337">Error: Could not find active page</status>
-</kw>
-<kw name="Click" owner="Browser">
-<arg>selector=${SEARCH_BTUN}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="NOT RUN" start="2026-01-18T16:58:27.297277" elapsed="0.000431"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<arg>time_=5s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="NOT RUN" start="2026-01-18T16:58:27.298197" elapsed="0.000333"/>
-</kw>
-<status status="FAIL" start="2026-01-18T16:58:05.288749" elapsed="22.010194">Error: Could not find active page</status>
-</kw>
-<msg time="2026-01-18T16:58:27.347949" level="INFO">Switching context to context=45f6a49e-e32b-48b0-b928-25857e76f5e2 in CURRENT</msg>
-<msg time="2026-01-18T16:58:27.354300" level="INFO">Successfully changed active context: context=45f6a49e-e32b-48b0-b928-25857e76f5e2</msg>
-<msg time="2026-01-18T16:58:27.367434" level="INFO">Successfully closed Context</msg>
-<status status="FAIL" start="2026-01-18T16:57:59.407316" elapsed="27.892442">Error: Could not find active page</status>
+<msg time="2026-01-25T19:12:27.736847" level="INFO">Switching context to context=6fd22c0c-ed5a-43d4-8e6e-186478e42bd6 in CURRENT</msg>
+<msg time="2026-01-25T19:12:27.745880" level="INFO">Successfully changed active context: context=6fd22c0c-ed5a-43d4-8e6e-186478e42bd6</msg>
+<msg time="2026-01-25T19:12:27.776431" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2026-01-25T19:12:23.664139" elapsed="4.048835"/>
 </test>
-<status status="FAIL" start="2026-01-18T16:57:59.114206" elapsed="28.256131"/>
+<status status="PASS" start="2026-01-25T19:12:23.460266" elapsed="4.317833"/>
 </suite>
-<status status="FAIL" start="2026-01-18T16:57:59.103969" elapsed="28.280440"/>
+<status status="PASS" start="2026-01-25T19:12:23.454188" elapsed="4.334515"/>
 </suite>
-<status status="FAIL" start="2026-01-18T16:57:59.047561" elapsed="28.354756"/>
+<status status="PASS" start="2026-01-25T19:12:23.419701" elapsed="4.378255"/>
 </suite>
 <statistics>
 <total>
-<stat pass="0" fail="1" skip="0">All Tests</stat>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Playwright Project" id="s1" pass="0" fail="1" skip="0">Playwright Project</stat>
-<stat name="Tests" id="s1-s1" pass="0" fail="1" skip="0">Playwright Project.Tests</stat>
-<stat name="Serverest-Front-Test" id="s1-s1-s1" pass="0" fail="1" skip="0">Playwright Project.Tests.Serverest-Front-Test</stat>
+<stat name="Playwright Project" id="s1" pass="1" fail="0" skip="0">Playwright Project</stat>
+<stat name="Tests" id="s1-s1" pass="1" fail="0" skip="0">Playwright Project.Tests</stat>
+<stat name="Internet-Heroku-App" id="s1-s1-s1" pass="1" fail="0" skip="0">Playwright Project.Tests.Internet-Heroku-App</stat>
 </suite>
 </statistics>
 <errors>
