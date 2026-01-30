@@ -23,7 +23,6 @@ Utilizing the search filter
     fill login fields
     Click on the "entrar" button
     Search for an item
-     
 
 Product interaction
     open browser
@@ -31,6 +30,3 @@ Product interaction
     fill login fields
     Click on the "entrar" button
     Get product name
-
-
-    

@@ -1,6 +1,6 @@
 *** Settings ***
 Resource     ../resources/herouku-app/internet-heroku-app.resource
-Library      Browser
+#Library      Browser
 
 
 *** Test Cases ***
