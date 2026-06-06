@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Robot Framework & Playwright Results
+results/
+browser/
+log.html
+report.html
+output.xml
+playwright-log.txt
+
+# Runner / CI specific
+_diag/
+_work/
+actions-runner/
+bin/
+externals/
+
+# Node dependencies (if any)
+node_modules/
+
+# Local configuration
+.env
+.python-version
