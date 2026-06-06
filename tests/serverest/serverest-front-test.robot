@@ -1,5 +1,5 @@
 *** Settings ***
-Resource     ../resources/serverest-test/serverest-front.resource
+Resource     ../../resources/pages/serverest/serverest-front.resource
 Library      Browser
 
 

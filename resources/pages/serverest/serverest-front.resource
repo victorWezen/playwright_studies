@@ -21,7 +21,7 @@ ${USER_PASSWORD}   123456
 open browser
     New Browser    browser=${BROWSER}
         ...        headless=${HEADLESS}
-    New Context    viewport={"width": 1200, "height":800 }
+    New Context    viewport={"width": 1200, "height":1080 }
 
 Go to the page URL
     New Page    url=${BASE_URL}
@@ -41,7 +41,7 @@ Search for an item
     Click                      selector=${SEARCH_FILTER}
     Type Text                  selector=${SEARCH_FILTER}        txt= Produto Qualquer
     Click                      selector=${SEARCH_BTUN}
-      
+
 Get product name
     Click        selector=${PRODUCT_NAME_TAB}
 
@@ -54,11 +54,3 @@ Insert new user data
     Fill Text    selector=${CADASTAR_SENHA}     txt=${USER_PASSWORD}
     Click        selector=${FINISH_CADASTRO_BUTTON}
     Sleep    time_=5s
-   
-    
-
-
-    
-
-        
-    
